@@ -1,0 +1,15 @@
+{
+  "$schema": "https://opengame.io/schema/opengame.json",
+  "title": "Lantern Deep",
+  "tagline": "auto",
+  "description": "Carry the last lantern into a drowned dungeon. Clear each procedurally-built floor, choose one blessing, and descend — the Warden waits every third floor. A complete roguelike dungeon crawler with five shade types, dash i-frames, XP levels and an endless descent.",
+  "genre": "rpg",
+  "kind": "game",
+  "build": {
+    "output": "."
+  },
+  "controls": "auto",
+  "players": {
+    "mode": "single"
+  }
+}
