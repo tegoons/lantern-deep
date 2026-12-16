@@ -1,15 +1,1 @@
-{
-  "$schema": "https://opengame.io/schema/opengame.json",
-  "title": "Lantern Deep",
-  "tagline": "auto",
-  "description": "Carry the last lantern into a drowned dungeon. Clear each procedurally-built floor, choose one blessing, and descend — the Warden waits every third floor. A complete roguelike dungeon crawler with five shade types, dash i-frames, XP levels and an endless descent.",
-  "genre": "rpg",
-  "kind": "game",
-  "build": {
-    "output": "."
-  },
-  "controls": "auto",
-  "players": {
-    "mode": "single"
-  }
-}
+{"$schema":"https://opengame.io/schema/opengame.json","build":{"output":"."},"controls":"auto","description":"Explore Ember Vale as Luma, keeper of the last lantern, in a bright anime-style 3D action RPG. Master fire, water and lightning, trigger elemental reactions (Vaporize, Overcharge, Electrocharge), level up through slime and golem waves, and defeat the Elder Stone Warden boss. Procedural world, synthesized audio, single file, fully offline.","genre":"rpg","kind":"game","players":{"mode":"single"},"tagline":"auto","title":"Lantern Deep"}
